@@ -1,5 +1,13 @@
-### 1. WHERE Clause
+-- ==========================================
+-- Day 2 - Filtering & Sorting
+-- Topics:
+-- 1. WHERE
+-- 2. ORDER BY
+-- 3. DISTINCT
+-- 4. LIMIT
+-- ==========================================
 
+-- WHERE
 SELECT * FROM employees
 WHERE salary = 40000;
 
@@ -9,33 +17,50 @@ WHERE name = 'Rahul';
 SELECT * FROM employees
 WHERE salary > 35000;
 
-### 2. ORDER BY
+SELECT * FROM employees
+WHERE salary <= 40000;
 
+SELECT * FROM employees
+WHERE salary >= 40000;
+
+SELECT * FROM employees
+WHERE salary != 35000;
+
+SELECT * FROM employees
+WHERE id = 4;
+
+SELECT * FROM employees
+WHERE salary > 30000;
+
+SELECT * FROM employees
+WHERE name != 'Rahul';
+
+-- ORDER BY
 SELECT * FROM employees
 ORDER BY salary ASC;
 
 SELECT * FROM employees
-ORDER BY salary;
-
-SELECT * FROM employees
 ORDER BY salary DESC;
 
-### 3. DISTINCT
+SELECT * FROM employees
+ORDER BY name ASC;
 
-SELECT DISTINCT department
-FROM students;
+SELECT name FROM employees
+ORDER BY name DESC;
 
-### 4. LIMIT
+-- DISTINCT
+SELECT DISTINCT salary
+FROM employees;
+
+-- LIMIT
+SELECT * FROM employees
+LIMIT 1;
 
 SELECT * FROM employees
-LIMIT 3;
+LIMIT 2;
 
-
-
-SELECT *
-FROM employees
-WHERE salary > 35000
-ORDER BY salary DESC;
+SELECT * FROM employees
+LIMIT 4;
 
 
 

@@ -107,7 +107,7 @@ SQL-Practice/
 
 - [x] Day 1 Completed
 - [x] Day 2 Completed
-- [ ] Day 3
+- [x] Day 3 Completed
 - [ ] Day 4
 - [ ] Day 5
 - [ ] Day 6
