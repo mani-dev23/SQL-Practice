@@ -16,11 +16,15 @@ This repository contains my daily SQL practice, notes, and exercises from basic 
 - SELECT
 - SELECT Specific Columns
 
+Status: ✅ Completed
+
 ### ✅ Day 2 - Filtering & Sorting
 - WHERE
 - ORDER BY
 - DISTINCT
 - LIMIT
+
+Status: ✅ Completed
 
 ### ⬜ Day 3 - Operators
 - AND
@@ -30,9 +34,13 @@ This repository contains my daily SQL practice, notes, and exercises from basic 
 - IN
 - LIKE
 
+Status: ✅ Completed
+
 ### ⬜ Day 4 - Data Manipulation
 - UPDATE
 - DELETE
+
+Status: ✅ Completed
 
 ### ⬜ Day 5 - Aggregate Functions
 - COUNT()
@@ -108,7 +116,7 @@ SQL-Practice/
 - [x] Day 1 Completed
 - [x] Day 2 Completed
 - [x] Day 3 Completed
-- [ ] Day 4
+- [x] Day 4 Completed
 - [ ] Day 5
 - [ ] Day 6
 - [ ] Day 7
