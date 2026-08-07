@@ -49,6 +49,8 @@ Status: ✅ Completed
 - MIN()
 - MAX()
 
+Status: ✅ Completed
+
 ### ⬜ Day 6 - GROUP BY & HAVING
 - GROUP BY
 - HAVING
@@ -117,7 +119,7 @@ SQL-Practice/
 - [x] Day 2 Completed
 - [x] Day 3 Completed
 - [x] Day 4 Completed
-- [ ] Day 5
+- [x] Day 5
 - [ ] Day 6
 - [ ] Day 7
 - [ ] Day 8
